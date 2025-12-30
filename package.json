@@ -1,0 +1,26 @@
+{
+  "name": "study-ui",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alon4ic/study-UI.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Alon4ic/study-UI/issues"
+  },
+  "homepage": "https://github.com/Alon4ic/study-UI#readme",
+  "dependencies": {
+    "vite": "^7.3.0"
+  }
+}
